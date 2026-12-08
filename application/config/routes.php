@@ -53,9 +53,9 @@ $route['default_controller'] = 'dashboard';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
 
-<<<<<<< HEAD
 $route['admin'] = 'administrator/Admin_dashboard_controller/index';
 $route['admin/login'] = 'administrator/admin_auth_controller/index';
+
 $route['admin/logout'] = 'administrator/admin_auth_controller/logout';
 
 #admin kategori
@@ -73,6 +73,31 @@ $route['admin/produk/hapus/(:num)'] = 'administrator/Produk_controller/hapus_pro
 
 $route['admin/produk/hapus_gambar/(:num)/(:num)'] =
     'administrator/Produk_controller/hapus_gambar/$1/$2';
-=======
-$route['admin'] = 'administrator/Admin_dashboard_controller/index';
->>>>>>> 37b6ec0657b0c4864c227d0ba038598c3b0c9d7f
+
+$route['admin/logout'] = 'administrator/admin_auth_controller/logout';
+#kota2422500035
+$route['admin/kota2422500035'] = 'administrator/kota2422500035_controller/index';
+$route['admin/kota2422500035/tambah'] = 'administrator/kota2422500035_controller/tambah_kota2422500035';
+$route['admin/kota2422500035/hapus/(:num)'] = 'administrator/kota2422500035_controller/hapus_kota2422500035/$1';
+$route['admin/kota2422500035/ubah/(:num)'] = 'administrator/kota2422500035_controller/ubah_kota2422500035/$1';
+
+#pelanggan
+$route['login'] = 'pelanggan_controller/login';
+$route['register'] = 'pelanggan_controller/register';
+$route['logout'] = 'pelanggan_controller/logout';
+
+$route['profil'] = 'pelanggan_controller/profil';
+
+#ecom
+$route['produk'] = 'produk_controller/detail';
+$route['produk/(:num)'] = 'produk_controller/detail/$1';
+
+#keranjang
+$route['keranjang'] = 'keranjang_controller/index';
+$route['keranjang/tambah'] = 'keranjang_controller/tambah';
+$route['keranjang/ubah'] = 'keranjang_controller/ubah_keranjang';
+$route['keranjang/hapus'] = 'keranjang_controller/hapus_produk_keranjang';
+
+#pesanan
+$route['pesanan'] = 'pesanan_controller/index';
+$route['pesanan/tambah'] = 'pesanan_controller/tambah_pesanan';

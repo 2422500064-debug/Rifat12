@@ -1,0 +1,22 @@
+PERBAIKAN LOGIN - PWB 2422500064
+
+Perubahan:
+1. Memperbaiki model login agar memeriksa password yang dimasukkan, mendukung hash MD5 lama dari database proyek dan password_hash untuk akun yang dimigrasikan.
+2. Mengubah controller login agar mengirim password asli ke model untuk diverifikasi (password tidak disimpan/ditampilkan).
+3. Mengamankan halaman dashboard admin agar hanya dapat dibuka setelah login.
+4. Menampilkan pesan validasi pada halaman login.
+5. Memastikan file PHP di application tidak memiliki error sintaks dan konflik merge marker.
+
+Cara menjalankan:
+1. Ekstrak folder pwb_2422500064 ke htdocs (XAMPP) atau document root server.
+2. Jalankan Apache dan MySQL.
+3. Import pwb_2422500064.sql ke phpMyAdmin. Database yang diharapkan: pwb_2422500064.
+4. Periksa application/config/database.php: username/password MySQL harus sesuai konfigurasi lokal.
+5. Buka http://localhost/pwb_2422500064/admin/login
+6. Berdasarkan data pada SQL yang disertakan, akun yang cocok adalah:
+   Username: admin
+   Password: admin
+
+Catatan:
+- Pengujian yang dapat dilakukan di lingkungan ini adalah pemeriksaan sintaks PHP dan pemeriksaan file. Login langsung ke MySQL lokal Anda belum dapat diuji dari sini.
+- Untuk keamanan, ganti password default setelah berhasil masuk.
